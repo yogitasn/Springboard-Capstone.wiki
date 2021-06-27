@@ -52,36 +52,40 @@ code=urls[5]
 ```
 Paid Parking Dataset (2012-2017)
 
-Interested columns to clean and transform
+Interested columns to clean and transform. Historic data needs to be transformed to get them in common format.
 
-* occupancydatetime
-* paidoccupancy
-* blockfacename
-* sideofstreet
-* sourceelementkey
-* parkingtimelimitcategory
-* available_spots
-* paidparkingarea
-* paidparkingsubarea
-* paidparkingrate
-* parkingcategory
-* latitude
-* longitude
+| Column | Description |
+| ------------- | ------------- | 
+| occupancydatetime | The date and time (minute) of the transaction as recorded |
+| paidoccupancy | This is the number of vehicles paid for parking at this time. |
+| blockfacename | Street segment, name of street with the “from street” and “to street;" Example is "1ST AVE BETWEEN BELL ST AND BATTERY ST" |
+| sideofstreet | Options are: E, S, N, W, NE, SW, SE, NW |
+| sourceelementkey | Unique identifier for the city street segment where the pay station is located |
+| parkingtimelimitcategory |In minutes. Options are 120 (2-hour parking), 240 (4-hour parking), 30, or 600 (10-hour parking)|
+| available_spots | Number of paid spaces on the blockface at the given date and time. |
+| paidparkingarea | The primary name of a paid parking neighborhood. Example is Commercial Core.|
+| paidparkingsubarea | A subset of a paid parking area—not all paid parking areas have subareas. |
+| paidparkingrate |Parking rate charged at date and time| 
+| parkingcategory| An overall description of the type of parking allowed on a blockface|
+| latitude | Latitude of a location |
+| longitude | Longitude of a location |
 
 Paid Parking Dataset (2018- Present)
 
-* occupancydatetime
-* paidoccupancy
-* blockfacename
-* sideofstreet
-* sourceelementkey
-* parkingtimelimitcategory
-* available_spots
-* paidparkingarea
-* paidparkingsubarea
-* paidparkingrate
-* parkingcategory
-* location
+| Column | Description |
+| ------------- | ------------- | 
+| occupancydatetime | The date and time (minute) of the transaction as recorded |
+| paidoccupancy | This is the number of vehicles paid for parking at this time. |
+| blockfacename | Street segment, name of street with the “from street” and “to street;" Example is "1ST AVE BETWEEN BELL ST AND BATTERY ST" |
+| sideofstreet | Options are: E, S, N, W, NE, SW, SE, NW |
+| sourceelementkey | Unique identifier for the city street segment where the pay station is located |
+| parkingtimelimitcategory |In minutes. Options are 120 (2-hour parking), 240 (4-hour parking), 30, or 600 (10-hour parking)|
+| available_spots | Number of paid spaces on the blockface at the given date and time. |
+| paidparkingarea | The primary name of a paid parking neighborhood. Example is Commercial Core.|
+| paidparkingsubarea | A subset of a paid parking area—not all paid parking areas have subareas. |
+| paidparkingrate |Parking rate charged at date and time| 
+| parkingcategory| An overall description of the type of parking allowed on a blockface|
+| Location| Calculated based on the known location of a pay station along the same blockface.|
 
 Blockface
 * station_id
