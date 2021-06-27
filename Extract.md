@@ -84,3 +84,28 @@ Paid Parking Dataset (2018- Present)
 * location
 
 Blockface
+* station_id
+* station_address
+* side
+* block_nbr
+* parking_category
+* wkd_rate1
+* wkd_start1
+* wkd_end1
+* wkd_rate2
+* wkd_start2
+* wkd_end2
+* wkd_rate3
+* wkd_start3
+* wkd_end3
+* sat_rate1
+* sat_start1
+* sat_end1
+* sat_rate2
+* sat_start2
+* sat_end2
+* sat_rate3
+* sat_start3
+* sat_end3
+* parking_time_limit
+* subarea
