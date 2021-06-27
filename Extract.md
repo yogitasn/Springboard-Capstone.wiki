@@ -1,6 +1,8 @@
 Below is the summary of data sources in this project:
-Method	Source	Categories	Feature/Key	Frequency	Unit	Descriptio
-n
+Python script for downloading the files from Seattle Open Data to Azure file share.
+
+Paid Parking Data is available for the city of Seattle from 2012 to the Present. Except for the year 2020 (pandemic) all other years had file size of about 42 GB. Downloading the files was not straightforward as each file has a unique code associated with it. To fully automate the ingestion process, the code was extracted via an python automation script using Selenium and Headless Chrome browser.
+
 | Method| Source| Feature/Key | Frequency | Description |
 | ------------- | ------------- | ------------- | ---------------|-------------------------|
 | Python/Selenium | [Seattle Open Data](https://data.seattle.gov/) | 2012 Year-to-Date Historic | Once | Entire Paid Parking records for the year 2012 |
