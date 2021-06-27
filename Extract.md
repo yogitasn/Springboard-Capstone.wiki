@@ -21,11 +21,9 @@ Extraction Code:
 `
 driver = webdriver.Chrome(chrome_options=chrome_options, executable_path=chromeDriver_Path)
 
-# get request to target the site selenium is active on
 driver.get(self.seattle_open_data_url)
 time.sleep(2)
 
-# Enter the search '{Year} Paid Parking' in the search bar 
 search_data = driver.find_element_by_xpath(self.search_dataByYear)
 if year !=current_year:
    search_data.send_keys("{} Paid Parking".format(year))
@@ -33,13 +31,11 @@ else:
    search_data.send_keys("Paid Parking Last 30 days")
    time.sleep(4)
 
-# Click on the search '{Year} Paid Parking' in the dropdown 
 print(driver.find_element_by_xpath(self.parking_Occpn_Option).text)
 driver.find_element_by_xpath(self.parking_Occpn_Option).click()
 
 time.sleep(10)
 
-# Get the URL of Parking Occupancy Data by Year
 url=driver.find_element_by_xpath(self.parking_Occpn_Option_ByYear).get_attribute("href")
 global url_type, file_extn
 
