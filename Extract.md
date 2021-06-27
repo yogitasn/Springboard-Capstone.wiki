@@ -1,7 +1,7 @@
 Below is the summary of data sources in this project:
 Python script for downloading the files from Seattle Open Data to Azure file share.
 
-Paid Parking Data is available for the city of Seattle from 2012 to the Present. Except for the year 2020 (pandemic) all other years had file size of about 42 GB. Downloading the files was not straightforward as each file has a unique code associated with it. To fully automate the ingestion process, the code was extracted via an python automation script using Selenium and Headless Chrome browser.
+Paid Parking Data is available for the city of Seattle in form of `CSV` from 2012 to the Present. Except for the year 2020 (pandemic) all other years had file size of about 42 GB. Downloading the files was not straightforward as each file has a unique code associated with it. To fully automate the ingestion process, the code was extracted via an python automation script using Selenium and Headless Chrome browser.
 
 | Method| Source| Feature/Key | Frequency | Description |
 | ------------- | ------------- | ------------- | ---------------|-------------------------|
@@ -16,3 +16,74 @@ Paid Parking Data is available for the city of Seattle from 2012 to the Present.
 | Python/Selenium | [Seattle Open Data](https://data.seattle.gov/) | 2020 Year-to-Date Historic | Once |Entire Paid Parking records for the year 2020 |
 | Python/Selenium | [Seattle Open Data](https://data.seattle.gov/) | 2021 Year-to-Date Delta    | Daily |Delta Paid Parking records for the year 2021 |
 | Python/Selenium | [Blockface](https://data-seattlecitygis.opendata.arcgis.com/datasets/a1458ad1abca41869b81f7c0db0cd777_0) | Daily | 2021 Year-to-Date Delta    | Entire Paid Parking records for the year 2021 |
+
+Extraction Code:
+`driver = webdriver.Chrome(chrome_options=chrome_options, executable_path=chromeDriver_Path)
+
+        # get request to target the site selenium is active on
+        driver.get(self.seattle_open_data_url)
+        time.sleep(2)
+
+        # Enter the search '{Year} Paid Parking' in the search bar 
+        search_data = driver.find_element_by_xpath(self.search_dataByYear)
+        if year !=current_year:
+            search_data.send_keys("{} Paid Parking".format(year))
+        else:
+            search_data.send_keys("Paid Parking Last 30 days")
+        time.sleep(4)
+
+        # Click on the search '{Year} Paid Parking' in the dropdown 
+        print(driver.find_element_by_xpath(self.parking_Occpn_Option).text)
+        driver.find_element_by_xpath(self.parking_Occpn_Option).click()
+
+        time.sleep(10)
+
+        # Get the URL of Parking Occupancy Data by Year
+        url=driver.find_element_by_xpath(self.parking_Occpn_Option_ByYear).get_attribute("href")
+        global url_type, file_extn
+
+        urls=url.split("/")
+
+        if "Archive" in url:
+            url_type ="Archive"
+            file_extn =".zip" 
+        else:
+            url_type = "Latest"
+            file_extn = ".csv"
+        
+        code=urls[5]
+`
+Paid Parking Dataset (2012-2017)
+
+Interested columns to clean and transform
+
+* occupancydatetime
+* paidoccupancy
+* blockfacename
+* sideofstreet
+* sourceelementkey
+* parkingtimelimitcategory
+* available_spots
+* paidparkingarea
+* paidparkingsubarea
+* paidparkingrate
+* parkingcategory
+* latitude
+* longitude
+
+Paid Parking Dataset (2018- Present)
+
+* occupancydatetime
+* paidoccupancy
+* blockfacename
+* sideofstreet
+* sourceelementkey
+* parkingtimelimitcategory
+* available_spots
+* paidparkingarea
+* paidparkingsubarea
+* paidparkingrate
+* parkingcategory
+* location
+
+Blockface
