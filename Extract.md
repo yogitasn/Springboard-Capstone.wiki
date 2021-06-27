@@ -88,28 +88,31 @@ Paid Parking Dataset (2018- Present)
 | Location| Calculated based on the known location of a pay station along the same blockface.|
 
 Blockface
-* station_id
-* station_address
-* side
-* block_nbr
-* parking_category
-* wkd_rate1
-* wkd_start1
-* wkd_end1
-* wkd_rate2
-* wkd_start2
-* wkd_end2
-* wkd_rate3
-* wkd_start3
-* wkd_end3
-* sat_rate1
-* sat_start1
-* sat_end1
-* sat_rate2
-* sat_start2
-* sat_end2
-* sat_rate3
-* sat_start3
-* sat_end3
-* parking_time_limit
-* subarea
+| Column | Description |
+| ------------- | ------------- | 
+| station_id| The date and time (minute) of the transaction as recorded |
+| station_address| This is the number of vehicles paid for parking at this time. |
+| side| Street segment, name of street with the “from street” and “to street;" Example is "1ST AVE BETWEEN BELL ST AND BATTERY ST" |
+| block_nbr| Options are: E, S, N, W, NE, SW, SE, NW |
+| parking_category| Unique identifier for the city street segment where the pay station is located |
+| wkd_rate1|In minutes. Options are 120 (2-hour parking), 240 (4-hour parking), 30, or 600 (10-hour parking)|
+| wkd_start1| Number of paid spaces on the blockface at the given date and time. |
+| wkd_end1| The primary name of a paid parking neighborhood. Example is Commercial Core.|
+| wkd_rate2|In minutes. Options are 120 (2-hour parking), 240 (4-hour parking), 30, or 600 (10-hour parking)|
+| wkd_start2| Number of paid spaces on the blockface at the given date and time. |
+| wkd_end2| The primary name of a paid parking neighborhood. Example is Commercial Core.|
+| wkd_rate3|In minutes. Options are 120 (2-hour parking), 240 (4-hour parking), 30, or 600 (10-hour parking)|
+| wkd_start3| Number of paid spaces on the blockface at the given date and time. |
+| wkd_end3| The primary name of a paid parking neighborhood. Example is Commercial Core.|
+| sat_rate1|In minutes. Options are 120 (2-hour parking), 240 (4-hour parking), 30, or 600 (10-hour parking)|
+| sat_start1| Number of paid spaces on the blockface at the given date and time. |
+| sat_end1| The primary name of a paid parking neighborhood. Example is Commercial Core.|
+| sat_start2|In minutes. Options are 120 (2-hour parking), 240 (4-hour parking), 30, or 600 (10-hour parking)|
+| wkd_start3| Number of paid spaces on the blockface at the given date and time. |
+| sat_end2| The primary name of a paid parking neighborhood. Example is Commercial Core.|
+| sat_start3|In minutes. Options are 120 (2-hour parking), 240 (4-hour parking), 30, or 600 (10-hour parking)|
+| wkd_start3| Number of paid spaces on the blockface at the given date and time. |
+| sat_end3| The primary name of a paid parking neighborhood. Example is Commercial Core.|
+| parking_time_limit| The primary name of a paid parking neighborhood. Example is Commercial Core.|
+| subarea| The primary name of a paid parking neighborhood. Example is Commercial Core.|
+
