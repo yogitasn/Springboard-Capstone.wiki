@@ -1,5 +1,12 @@
 This project uses pytest for Testing
 
+Pytest: Library to test the source code.
+Pytest-Coverage: Library to get the testing coverage details.
+
+Navigate to project tests and execute command `pytest -v`
+
+Use `pytest --cov` to get details on the coverage
+
 | Functions| Description| 
 | ------------- | ------------- |
 | `test_blockface_read_csv`| To Test Blockface is read correctly into a dataframe |
