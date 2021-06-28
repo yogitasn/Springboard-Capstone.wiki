@@ -1,4 +1,4 @@
-# Occupancy Historic Transformations
+# Occupancy Transformations
 
 ## Historic dataset (2012-2017)
 * Use StructField/StructType to convert columns to specific data types
@@ -15,6 +15,8 @@
 * For the current year, apply a check to load only delta records based on last processed paid occupancy date.
 * Generate date dimensions day_of_week, month
 * Record the processing status in a Postgres table for one- time processing of historic dataset for each year from 2018-2020. Logic is in place to check the job status of historic dataprocessing and accordingly process the dataset. For the current year 2021, store the status and the last date processed.
+
+# Blockface Transformations
 
 ## Blockface dataset
 * Use StructField/StructType to convert columns to specific data types
