@@ -1,0 +1,1 @@
+![ERD chart](https://github.com/yogitasn/Springboard-Capstone/blob/master/Documentation/DataModel.PNG)
