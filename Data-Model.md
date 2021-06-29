@@ -1,6 +1,6 @@
 ![Data Model](https://github.com/yogitasn/Springboard-Capstone/blob/master/Documentation/DataModel.PNG)
 
-Table	Rows	Columns	AVG row length	Table size	Period	Description
+
 | Table	| Rows | Columns | Period | Description | 
 | ------------- | ------------- | ------------ | --------------- | ----------------- |
 | dbo.paid_occupancy| 282478061 | 13 | 2012 | Historic 2012 paid occupancy |
@@ -23,4 +23,4 @@ Table	Rows	Columns	AVG row length	Table size	Period	Description
 | dbo.date_dim  | 254522 | 3 | 2019 | Historic 2019 date dimension|
 | dbo.date_dim | 164848| 3 | 2020|  Historic 2020 date dimension |
 | dbo.date_dim| 26640 | 3 | 2021 |  Delta 2021 date dimension |
-| dbo.blockface | 26640 | 3 | 2021 |  Blockface dimension |
+| dbo.blockface | 47699| 25 | 2021 |  Blockface dimension |
