@@ -15,7 +15,7 @@ Paid Parking Data is available for the city of Seattle in form of `CSV` from 201
 | Python/Selenium | [Seattle Open Data](https://data.seattle.gov/) | 2019 Year-to-Date Historic | Once |Entire Paid Parking records for the year 2019 |
 | Python/Selenium | [Seattle Open Data](https://data.seattle.gov/) | 2020 Year-to-Date Historic | Once |Entire Paid Parking records for the year 2020 |
 | Python/Selenium | [Seattle Open Data](https://data.seattle.gov/) | 2021 Year-to-Date Delta    | Daily |Delta Paid Parking records for the year 2021 |
-| Python/Selenium | [Blockface](https://data-seattlecitygis.opendata.arcgis.com/datasets/a1458ad1abca41869b81f7c0db0cd777_0) | Daily |Blocface Dataset updated daily|
+| Python/Selenium | [Blockface](https://data-seattlecitygis.opendata.arcgis.com/datasets/a1458ad1abca41869b81f7c0db0cd777_0) | Daily | Daily Blockface Data | Blocface Dataset updated daily|
 
 Extraction Code:
 ```
